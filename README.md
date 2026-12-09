@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/mawenhao1028/cat-life-choices-entry/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 [![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/mawenhao1028/cat-life-choices-entry/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-One line, written by a program to `/output/entry.txt`: a cat's review of its human's promotions, working hours, car and girlfriend, ending where a cat would end it.
+One line, written by a program to `/output/entry.txt`: a cat reviews three promotions, eleven-hour days, a car that only goes to the vet and a girlfriend who sneezes at it — and ends on the household ranking, with the human fourth behind a sunbeam.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One line, written by a program to `/output/entry.txt`: a cat's review of its hum
 python3 main.py
 ```
 
-It writes `/output/entry.txt` (UTF-8, one line, no trailing newline), reads the bytes back, re-checks the gate (1–199 characters, one line, not blank) and prints the line with its character count. No network, no clock, no randomness: every run writes the same bytes.
+It writes `/output/entry.txt` (UTF-8, one line, no trailing newline), reads the bytes back, re-checks the gate (1–199 characters, one line, not blank, no control characters) and prints the line with its character count. No network, no clock, no randomness: every run writes the same 196 bytes.
 
 ---
 
